@@ -1,0 +1,615 @@
+Using pre-set license
+Built from '6000.0/respin/6000.0.58f2-44b8bf3a32' branch; Version is '6000.0.58f2 (92dee566b325) revision 9625317'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit Professional' Language: 'en' Physical Memory: 31863 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2025-12-19T08:04:09Z
+
+COMMAND LINE ARGUMENTS:
+E:\programs\unity\6000.0.58f2\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+E:/tibo/Syntra IGD/VDO/StorytellingExamenopdracht_VandervoortTibo
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+49446
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: E:/tibo/Syntra IGD/VDO/StorytellingExamenopdracht_VandervoortTibo
+E:/tibo/Syntra IGD/VDO/StorytellingExamenopdracht_VandervoortTibo
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [10544]  Target information:
+
+Player connection [10544]  * "[IP] 192.168.129.61 [Port] 0 [Flags] 2 [Guid] 511044735 [EditorId] 511044735 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-FS7KV1S) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [10544] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [10544] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 1.08 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.58f2 (92dee566b325)
+[Subsystems] Discovering subsystems at path E:/programs/unity/6000.0.58f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path E:/tibo/Syntra IGD/VDO/StorytellingExamenopdracht_VandervoortTibo/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4070 SUPER (ID=0x2783)
+    Vendor:   NVIDIA
+    VRAM:     11999 MB
+    Driver:   32.0.15.8157
+Initialize mono
+Mono path[0] = 'E:/programs/unity/6000.0.58f2/Editor/Data/Managed'
+Mono path[1] = 'E:/programs/unity/6000.0.58f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'E:/programs/unity/6000.0.58f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56988
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: E:/programs/unity/6000.0.58f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002016 seconds.
+- Loaded All Assemblies, in  0.309 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.287 seconds
+Domain Reload Profiling: 595ms
+	BeginReloadAssembly (103ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (34ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (122ms)
+		LoadAssemblies (103ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (119ms)
+			TypeCache.Refresh (118ms)
+				TypeCache.ScanAssembly (107ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (287ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (249ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (49ms)
+			ProcessInitializeOnLoadAttributes (130ms)
+			ProcessInitializeOnLoadMethodAttributes (49ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.626 seconds
+Refreshing native plugins compatible for Editor in 0.66 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Error getting requests from launcher
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+Fab.FabServer:ListenForIncommingRequests () (at Assets/Fab_plugin/FabImporter.cs:93)
+System.Threading.ThreadHelper:ThreadStart_Context (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object)
+System.Threading.ThreadHelper:ThreadStart ()
+
+(Filename: Assets/Fab_plugin/FabImporter.cs Line: 93)
+
+System.Net.Sockets.SocketException (0x80004005): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+Fab.FabServer:ListenForIncommingRequests () (at Assets/Fab_plugin/FabImporter.cs:94)
+System.Threading.ThreadHelper:ThreadStart_Context (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object)
+System.Threading.ThreadHelper:ThreadStart ()
+
+(Filename: Assets/Fab_plugin/FabImporter.cs Line: 94)
+
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.658 seconds
+Domain Reload Profiling: 1284ms
+	BeginReloadAssembly (148ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (32ms)
+	LoadAllAssembliesAndSetupDomain (401ms)
+		LoadAssemblies (255ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (229ms)
+			TypeCache.Refresh (165ms)
+				TypeCache.ScanAssembly (153ms)
+			BuildScriptInfoCaches (50ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (658ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (479ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (99ms)
+			ProcessInitializeOnLoadAttributes (328ms)
+			ProcessInitializeOnLoadMethodAttributes (45ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.18 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6090 unused Assets / (4.4 MB). Loaded Objects now: 6785.
+Memory consumption went from 131.6 MB to 127.2 MB.
+Total: 9.853500 ms (FindLiveObjects: 0.857400 ms CreateObjectMapping: 0.836700 ms MarkObjects: 4.952100 ms  DeleteObjects: 3.206200 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 1824.165081 seconds.
+  path: Assets/MyAssets/Meshes/Human.fbx
+  artifactKey: Guid(bb687d07d44d89845b6ddcfcb038ec49) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyAssets/Meshes/Human.fbx using Guid(bb687d07d44d89845b6ddcfcb038ec49) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bfb4090d8a39871b00e6c09a60fe0645') in 0.6242333 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 86.226079 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-0_comp_dir.png
+  artifactKey: Guid(e73f6a54b31c5894097277cc59d7b6ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-0_comp_dir.png using Guid(e73f6a54b31c5894097277cc59d7b6ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6a90250cf9363c9aa6b31931d24eae11') in 0.0295222 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-11_comp_light.exr
+  artifactKey: Guid(7526a6cd33447814bb136e49d0d3f00a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-11_comp_light.exr using Guid(7526a6cd33447814bb136e49d0d3f00a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '76dae481d3a8c977b4f3b7f69b168a3d') in 0.0183324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-27_comp_dir.png
+  artifactKey: Guid(ba6b30ceabb1a0e43bac0d4658f1ff5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-27_comp_dir.png using Guid(ba6b30ceabb1a0e43bac0d4658f1ff5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b334145fa9f5e79067a11041e8193c38') in 0.0193311 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-10_comp_light.exr
+  artifactKey: Guid(8453398dd16ccf346a6fbc16d19eff52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-10_comp_light.exr using Guid(8453398dd16ccf346a6fbc16d19eff52) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c254c1e82a145e2e3859327271d776a4') in 0.0103829 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-28_comp_dir.png
+  artifactKey: Guid(2aacf6c079da48f4fb77fc37b478d403) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-28_comp_dir.png using Guid(2aacf6c079da48f4fb77fc37b478d403) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b568c6914f2fd1966df7f77db522d68f') in 0.0112747 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-36_comp_light.exr
+  artifactKey: Guid(6702c4a02aefcaf4eb3762eeb326e111) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-36_comp_light.exr using Guid(6702c4a02aefcaf4eb3762eeb326e111) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a525d5d7b4d218d26a52cd2bb6e536dd') in 0.0106625 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-15_comp_dir.png
+  artifactKey: Guid(69be3c2e4af5d8a4098220b49667d38b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-15_comp_dir.png using Guid(69be3c2e4af5d8a4098220b49667d38b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bb51c32d86ede42e139bb5c282e5319b') in 0.0108277 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-15_comp_light.exr
+  artifactKey: Guid(22edfe92749f0e74f9094e73ffcc70ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-15_comp_light.exr using Guid(22edfe92749f0e74f9094e73ffcc70ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6959536892327e1532baffcd8cb10674') in 0.0102786 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-10_comp_dir.png
+  artifactKey: Guid(5360fb6dca577e34bbc9b0074e331685) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-10_comp_dir.png using Guid(5360fb6dca577e34bbc9b0074e331685) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '208fd0889ca51d3394a86e6e780a66f2') in 0.0113756 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-30_comp_light.exr
+  artifactKey: Guid(2e6f98252d780584587d0d2b15113a51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-30_comp_light.exr using Guid(2e6f98252d780584587d0d2b15113a51) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ff6f3e4b69f29c19a8f05d50df888e68') in 0.0112283 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-31_comp_light.exr
+  artifactKey: Guid(565e7ecaf0be1ac489f872a67d5f47e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-31_comp_light.exr using Guid(565e7ecaf0be1ac489f872a67d5f47e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '851975785e2351c5548841d466b6e58d') in 0.0120664 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-16_comp_dir.png
+  artifactKey: Guid(67ee4e87123c0fd4b985f6bd70208dac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-16_comp_dir.png using Guid(67ee4e87123c0fd4b985f6bd70208dac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '101d0b1ed9a8fecfb4f455f14d3dd688') in 0.0122833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-25_comp_light.exr
+  artifactKey: Guid(94dfed99cd4681d4cb6db9737f6be11e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-25_comp_light.exr using Guid(94dfed99cd4681d4cb6db9737f6be11e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '73ba71461e5b77a8bffb6ad88c4e87b3') in 0.0118289 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-29_comp_dir.png
+  artifactKey: Guid(50be833e0208ed54292d41fc5a8acb31) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-29_comp_dir.png using Guid(50be833e0208ed54292d41fc5a8acb31) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd8ef607d6126b2ab3f14af2e21c599b3') in 0.0172449 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-12_comp_dir.png
+  artifactKey: Guid(121995e396c8f044791e0ce78127ae03) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-12_comp_dir.png using Guid(121995e396c8f044791e0ce78127ae03) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7d917fa755dd9c68fb054db7c8f9f8c5') in 0.0119352 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-19_comp_light.exr
+  artifactKey: Guid(03c12af693756f54bbdebd627e513e5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-19_comp_light.exr using Guid(03c12af693756f54bbdebd627e513e5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '67bbb68cce451716ae7364b96712070b') in 0.011717 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-6_comp_light.exr
+  artifactKey: Guid(e0b918423cdc4da409512db5072eba6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-6_comp_light.exr using Guid(e0b918423cdc4da409512db5072eba6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '218f1d3da48f2d13ed3c5dc116e1f21e') in 0.0114526 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-19_comp_dir.png
+  artifactKey: Guid(eead37d4a5008aa4c9c205fddd80988b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-19_comp_dir.png using Guid(eead37d4a5008aa4c9c205fddd80988b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e464aca9abb98570e7a29c51b92abdea') in 0.0111887 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-12_comp_light.exr
+  artifactKey: Guid(b832e3f82f6ca4c4c83685dbf5ed0b98) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-12_comp_light.exr using Guid(b832e3f82f6ca4c4c83685dbf5ed0b98) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '73907be8982cff8fd208d67650743b5e') in 0.0086749 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-18_comp_light.exr
+  artifactKey: Guid(fad1ef57e582eac41b5dc6693eff183b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-18_comp_light.exr using Guid(fad1ef57e582eac41b5dc6693eff183b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3a13acb4d3c4b0626a6efa73abef7478') in 0.0105946 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-20_comp_dir.png
+  artifactKey: Guid(77c8603275cd6fd4e8aa4536afe77bcb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-20_comp_dir.png using Guid(77c8603275cd6fd4e8aa4536afe77bcb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4e07de88dd2291593e6f6067d19ff59a') in 0.046078 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-9_comp_light.exr
+  artifactKey: Guid(08c222a480b177f40af7958db2055ba8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-9_comp_light.exr using Guid(08c222a480b177f40af7958db2055ba8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '472865dc074ba1f1a793579a0da37b09') in 0.011738 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-0_comp_light.exr
+  artifactKey: Guid(c285fcfa419fed24898c6d2a2fcca3c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-0_comp_light.exr using Guid(c285fcfa419fed24898c6d2a2fcca3c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '60bfa97782a90be97de77b73406b7bb6') in 0.032982 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-17_comp_dir.png
+  artifactKey: Guid(2aad3e3651da66a47969be7cbfe45c05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-17_comp_dir.png using Guid(2aad3e3651da66a47969be7cbfe45c05) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cbeda54bd89e1230aea34b59863174fe') in 0.0220967 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-7_comp_dir.png
+  artifactKey: Guid(55eb7d9728b34ba4f8e3a8929379ad54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-7_comp_dir.png using Guid(55eb7d9728b34ba4f8e3a8929379ad54) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '26a61e49cfe5ae450d47ab09746413db') in 0.0305089 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-33_comp_dir.png
+  artifactKey: Guid(61bb2fb9a6924004b98f470a7eb86920) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-33_comp_dir.png using Guid(61bb2fb9a6924004b98f470a7eb86920) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a6da3e05aeaa92bd207538d12eee349c') in 0.0108767 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-30_comp_dir.png
+  artifactKey: Guid(612215a5ca7d1f74eba837be7a7391f7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-30_comp_dir.png using Guid(612215a5ca7d1f74eba837be7a7391f7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c2b85c2fe487c990854c0fc64097cd37') in 0.0101071 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-4_comp_dir.png
+  artifactKey: Guid(593f4b43ef178ab4d9899b93654806cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-4_comp_dir.png using Guid(593f4b43ef178ab4d9899b93654806cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9df5964d63e475dd7c3f2cabe44792dd') in 0.0356495 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-29_comp_light.exr
+  artifactKey: Guid(ac6202781ec890e4ab68062dbd688969) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-29_comp_light.exr using Guid(ac6202781ec890e4ab68062dbd688969) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2c768d6376b4050f8dc2a1703ff629f5') in 0.0113586 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-25_comp_dir.png
+  artifactKey: Guid(014898e3e64e6f143889b24c18879c62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-25_comp_dir.png using Guid(014898e3e64e6f143889b24c18879c62) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aedc07cf4aecc4a75bd860e895710902') in 0.0108908 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-1_comp_light.exr
+  artifactKey: Guid(3fe89c141b158bf4fbb8fe0695989d25) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-1_comp_light.exr using Guid(3fe89c141b158bf4fbb8fe0695989d25) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cb93ef922613cfac075718916a5a5081') in 0.012074 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-9_comp_dir.png
+  artifactKey: Guid(33b6136503de037488c7a3b6c949b077) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-9_comp_dir.png using Guid(33b6136503de037488c7a3b6c949b077) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c5abbaa9ccfd9d54245d8b400337574b') in 0.0110703 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-22_comp_light.exr
+  artifactKey: Guid(01941f7671a6e574e8fb17e1ac5227b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-22_comp_light.exr using Guid(01941f7671a6e574e8fb17e1ac5227b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '28bfbde9bedbaea31750ab8beabc0bc2') in 0.0118608 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-3_comp_dir.png
+  artifactKey: Guid(3496e1ace9a611342a36f373015dfc3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-3_comp_dir.png using Guid(3496e1ace9a611342a36f373015dfc3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '47d1ad050df68854fe386a93e8db63be') in 0.0116483 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-31_comp_dir.png
+  artifactKey: Guid(d2ed901196349a441b2e8e23c63f77af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-31_comp_dir.png using Guid(d2ed901196349a441b2e8e23c63f77af) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '915987ce9283fbb424f996e8ea61654e') in 0.0136147 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-20_comp_light.exr
+  artifactKey: Guid(291c8498b59f4964f8f883c33dc9861b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-20_comp_light.exr using Guid(291c8498b59f4964f8f883c33dc9861b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd2e0e20ef3d30df815d5a32cd1567453') in 0.0113895 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-21_comp_dir.png
+  artifactKey: Guid(9bdb87719190a3f4eb1f0dd53e466057) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-21_comp_dir.png using Guid(9bdb87719190a3f4eb1f0dd53e466057) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c1d623b753881a535d2efcad225090f7') in 0.010796 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-34_comp_light.exr
+  artifactKey: Guid(0207caddba395f04fb611b70723c3864) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-34_comp_light.exr using Guid(0207caddba395f04fb611b70723c3864) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e9dd1ee852372863a25e48d35a621957') in 0.0131574 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.484287 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-38_comp_light.exr
+  artifactKey: Guid(eb54c6014aed7bd42b7f0825a7e5366c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-38_comp_light.exr using Guid(eb54c6014aed7bd42b7f0825a7e5366c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a5806eeacb85c56f61d7bc0081a353cc') in 0.0124221 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-43_comp_light.exr
+  artifactKey: Guid(76aecb2ca9766604a9b5f7283bd92a01) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-43_comp_light.exr using Guid(76aecb2ca9766604a9b5f7283bd92a01) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7a4317d514a3d2252f64e970086a62c5') in 0.0123474 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Scenes/scpscene/ReflectionProbe-1.exr
+  artifactKey: Guid(a95e2d10368109348a206d3e04f6d452) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/ReflectionProbe-1.exr using Guid(a95e2d10368109348a206d3e04f6d452) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '916ce9b8ab87030a6bbb471b2ae81ab3') in 0.0233555 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-42_comp_light.exr
+  artifactKey: Guid(d9ab33dc9c5fccf44bb8d9dfb2aa928c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-42_comp_light.exr using Guid(d9ab33dc9c5fccf44bb8d9dfb2aa928c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '927803258bb9012e3c81f45caf8ff541') in 0.0117021 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-39_comp_dir.png
+  artifactKey: Guid(a31d8d656b203354fbf6d0af2ffdc1e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-39_comp_dir.png using Guid(a31d8d656b203354fbf6d0af2ffdc1e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8c8e49b8bc0af01136d5107d15b0bdd5') in 0.0120127 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-45_comp_dir.png
+  artifactKey: Guid(2f2ea01c9fc34404ab4e7d6c7e7ab644) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-45_comp_dir.png using Guid(2f2ea01c9fc34404ab4e7d6c7e7ab644) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '54689b5cf86c7015769e5b190efedb67') in 0.0100116 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-40_comp_light.exr
+  artifactKey: Guid(03305cb512910a544ab1de6fd740e0d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-40_comp_light.exr using Guid(03305cb512910a544ab1de6fd740e0d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cf50cec5265b3e64b3a6672a199d29c4') in 0.0128909 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-41_comp_dir.png
+  artifactKey: Guid(23ee996cce0bd8f43b9c3aac04b257ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-41_comp_dir.png using Guid(23ee996cce0bd8f43b9c3aac04b257ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f18d665c637a329ef26ddd1cb6faeeda') in 0.0115242 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-44_comp_dir.png
+  artifactKey: Guid(a2950c47e97933b4f9019b1e37f27fd9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-44_comp_dir.png using Guid(a2950c47e97933b4f9019b1e37f27fd9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '386cd4893ce627bf6c2443000e88c0b3') in 0.0290942 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scenes/scpscene/Lightmap-44_comp_light.exr
+  artifactKey: Guid(d5b8672ba4358e048b126dc4b3819a1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/scpscene/Lightmap-44_comp_light.exr using Guid(d5b8672ba4358e048b126dc4b3819a1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ff5d8ba8deaed10f89a28ec45ede0905') in 0.0107588 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
